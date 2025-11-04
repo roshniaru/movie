@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎟️ Movie Ticket Booking</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎬 Movie Ticket Booking</h1>
+
+    <div class="movie-container">
+      <label for="movie">Select Movie:</label>
+      <select id="movie">
+        <option value="200">dude (₹200)</option>
+        <option value="180">Lokah (₹180)</option>
+        <option value="150">kantara (₹150)</option>
+        <option value="150">idly kadai(₹150)</option>
+      </select>
+    </div>
+
+    <ul class="showcase">
+      <li><div class="seat"></div><small>Available</small></li>
+      <li><div class="seat selected"></div><small>Selected</small></li>
+      <li><div class="seat booked"></div><small>Booked</small></li>
+    </ul>
+
+    <div class="screen">SCREEN</div>
+
+    <div class="seats-container" id="seatsContainer"></div>
+
+    <p class="info">
+      Total Seats Selected: <span id="count">0</span> |
+      Total Price: ₹<span id="total">0</span>
+    </p>
+
+    <button id="confirm">Confirm Booking</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
